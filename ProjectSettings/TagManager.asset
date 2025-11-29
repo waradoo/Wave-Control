@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Ground
+  - GreenSlime
+  - AlphaWave
+  - LevitateWave
+  - MetalBox
+  - WoodenBox
+  - WakeWave
+  - ThrowWave
+  - StickySlime
+  - LevitateRange
+  - PressurePlate
+  - Wall
+  - CrackedWall
+  - Spikes
+  - Machine
+  - Belt
+  - DeathObject
+  - StickWall
+  - StickGround
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Player
+  - Water
+  - UI
+  - Slime
+  - Ground
+  - StickWall
+  - Lit
+  - Boxes
+  - Mirror
+  - Wall
+  - BackgroundUncollidable
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Sticky
+    uniqueID: 1627367429
+    locked: 0
+  - name: Lit
+    uniqueID: 3598213941
+    locked: 0
+  - name: Mirror
+    uniqueID: 2463427243
+    locked: 0
+  m_RenderingLayers:
+  - Default
